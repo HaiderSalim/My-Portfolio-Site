@@ -249,7 +249,7 @@
   });
 
   /* =========================================================
-   * 6. Copy Email Interaction + Live Tokyo (JST) & Lahore Clocks
+   * 6. Copy Email Interaction + Live Global (UTC) & Lahore Clocks
    * ========================================================= */
   const copyBtn = document.getElementById("copy-email-btn");
   const copyText = document.getElementById("copy-email-text");
@@ -270,7 +270,7 @@
     });
   }
 
-  const jstClock = document.getElementById("jst-clock");
+  const utcClock = document.getElementById("utc-clock");
   const pktClock = document.getElementById("pkt-clock");
   const updateClocks = () => {
     const now = new Date();
@@ -281,7 +281,7 @@
         minute: "2-digit",
         hour12: false,
       }).format(now);
-    if (jstClock) jstClock.textContent = fmt("Asia/Tokyo");
+    if (utcClock) utcClock.textContent = fmt("UTC");
     if (pktClock) pktClock.textContent = fmt("Asia/Karachi");
   };
   updateClocks();
